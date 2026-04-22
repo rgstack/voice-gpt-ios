@@ -27,12 +27,12 @@ A full voice conversation loop in native iOS:
 4. 🌍 **Detect language** — `NLLanguageRecognizer` figures out what language the reply is in.
 5. 🔊 **Speak it back** — `AVSpeechSynthesizer` picks the matching voice (English, French, German, Spanish, whatever the reply uses) and reads it aloud.
 
-The AI persona: **Julie** — terse, helpful, four-word answers.
+The AI persona: a terse, helpful assistant — instructed to answer in just four words.
 
 ```swift
 ChatMessage(
   role: .system,
-  content: "Your name is Julie and you can go to any extent to help. Just answer in 4 words."
+  content: "You can go to any extent to help. Just answer in 4 words."
 )
 ```
 
@@ -104,4 +104,4 @@ The code is private. Email me if you'd like to see it — happy to walk through 
 
 ---
 
-*Tagline: "Julie. Four words at a time."*
+*Tagline: "Four words at a time."*
