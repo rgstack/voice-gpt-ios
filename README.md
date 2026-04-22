@@ -1,6 +1,6 @@
 # Talk to the API. Before there was an app.
 
-## A voice-chat iOS app built two weeks after OpenAI's Chat Completions API launched.
+## A voice-chat iOS app built approximately two weeks after OpenAI's Chat Completions API launched.
 
 **Author:** Rajan Gupta · [rajangupta.ai](https://rajangupta.ai)
 
@@ -9,7 +9,7 @@
 ## The timing
 
 - **March 1, 2023** — OpenAI opens the `gpt-3.5-turbo` Chat Completions API to the public.
-- **March 14, 2023** — this repo is born.
+- **~March 13–14, 2023** — this repo is born (~2 weeks later).
 
 No ChatGPT iOS app existed yet. Voice-to-AI-to-voice was not a thing you could download. If you wanted to *talk* to a large language model on your phone, you had to build it.
 
